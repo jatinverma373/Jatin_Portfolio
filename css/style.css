@@ -848,6 +848,8 @@ html:not(.js) .pipeline li { border-color: var(--accent); color: var(--ink); }
 .media .brand-mark--tall { height: clamp(6rem, 12vw, 9rem); }
 .media .brand-mark--wide { height: clamp(3.6rem, 7vw, 5.2rem); }
 
+.certs__label { margin-top: 2rem; }
+
 /* ---------- Languages ---------- */
 .langs { padding-bottom: clamp(3.5rem, 7vw, 5.5rem); }
 .langs__head { display: grid; grid-template-columns: 1.1fr 1fr; gap: 1rem 3rem; align-items: end; margin-bottom: clamp(1.75rem, 3.5vw, 2.5rem); }
