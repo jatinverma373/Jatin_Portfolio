@@ -849,6 +849,7 @@ html:not(.js) .pipeline li { border-color: var(--accent); color: var(--ink); }
 .media .brand-mark--wide { height: clamp(3.6rem, 7vw, 5.2rem); }
 
 .certs__label { margin-top: 2rem; }
+.project__sub { margin-top: -.35rem; font-family: var(--f-mono); font-size: .7rem; letter-spacing: .05em; text-transform: uppercase; color: var(--accent); }
 
 /* ---------- Languages ---------- */
 .langs { padding-bottom: clamp(3.5rem, 7vw, 5.5rem); }
