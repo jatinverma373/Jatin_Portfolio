@@ -140,6 +140,25 @@
     });
   }
 
+  /* Folded details: links that point inside one open it first; printing opens all */
+  const openTo = hash => {
+    if (!hash || hash.length < 2) return;
+    const el = document.getElementById(decodeURIComponent(hash.slice(1)));
+    if (!el) return;
+    let opened = false;
+    for (let d = el.closest('details'); d; d = d.parentElement && d.parentElement.closest('details')) {
+      if (!d.open) { d.open = true; opened = true; }
+    }
+    if (opened) requestAnimationFrame(() => el.scrollIntoView());
+  };
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]');
+    if (a) openTo(a.getAttribute('href'));
+  });
+  window.addEventListener('hashchange', () => openTo(location.hash));
+  openTo(location.hash);
+  window.addEventListener('beforeprint', () => $$('details').forEach(d => { d.open = true; }));
+
   /* Custom cursor (desktop only) */
   const cursor = $('.cursor');
   if (cursor && !reduceMotion && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
