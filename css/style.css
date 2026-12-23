@@ -1354,3 +1354,17 @@ html:not(.js) .pipeline li { border-color: var(--accent); color: var(--ink); }
   .xp__co { flex-wrap: wrap; row-gap: .1rem; }
   .contact__side { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; align-items: center; max-width: none; }
 }
+
+/* Birbhum storyboard and team photos */
+.board-link { display: block; margin-top: 1.25rem; border: 1px solid var(--line-2); border-radius: var(--r); overflow: hidden; transition: border-color .25s; }
+.board-link:hover, .board-link:focus-visible { border-color: var(--accent); }
+.board-link img { width: 100%; height: auto; }
+.board-link__cap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .35rem 1.5rem; padding: 1rem 1.25rem; border-top: 1px solid var(--line); font-weight: 600; }
+.board-link__cap span { color: var(--accent); }
+.proof .media--wide { grid-column: span 2; align-self: center; }
+@media (min-width: 721px) {
+  .case__gallery.case__gallery--team { grid-template-columns: repeat(3, 1fr); grid-template-rows: none; grid-auto-rows: auto; }
+  .case__gallery--team .shot { aspect-ratio: 4 / 5; }
+  .case__gallery--team .shot--wide { grid-column: 1 / -1; aspect-ratio: 3 / 1; }
+  .case__gallery--team .shot:nth-child(2) img { object-position: 50% 15%; }
+}

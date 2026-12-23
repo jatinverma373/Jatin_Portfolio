@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Birbhum campaign storyboard · Jatin Verma</title>
+<link rel="icon" href="assets/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0d0d;--ink:#f3eee6;--ink-2:#c4beb3;--line:rgba(243,238,230,.2);--accent:#ff5a1f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.45 Inter,system-ui,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.board{width:100%;max-width:1600px;margin:auto;padding:40px 48px 32px;display:grid;gap:24px}
+header{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:end}
+h1{font:700 76px/.95 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.035em}
+em{font-family:"Instrument Serif",Georgia,serif;font-weight:400;color:var(--accent);letter-spacing:-.01em}
+.by{color:var(--ink-2);margin-top:14px}
+.stats{display:grid;grid-template-columns:repeat(4,auto);gap:24px;justify-content:space-between}
+.stats strong{display:block;font:700 34px/1.1 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.02em}
+.stats span{color:var(--ink-2);font-size:14px}
+.frames{display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:220px 330px 222px;gap:12px}
+figure{position:relative;overflow:hidden;border-radius:4px;background:#1c1c1c}
+figure img{width:100%;height:100%;object-fit:cover;display:block}
+.f2 img{object-position:50% 38%}
+figcaption{position:absolute;inset:auto 0 0;padding:56px 16px 13px;background:linear-gradient(transparent,rgba(8,8,8,.88));font-size:14px;line-height:1.35}
+figcaption b{display:block;font:400 27px/1.1 "Instrument Serif",Georgia,serif}
+.f1{grid-area:1/1/3/4}.f2{grid-area:1/4/2/7}.f3{grid-area:1/7/2/10}.f4{grid-area:1/10/2/13}
+.f5{grid-area:2/4/3/9}.f6{grid-area:2/9/3/13}.f7{grid-area:3/1/4/3}.f8{grid-area:3/3/4/5}.f9{grid-area:3/5/4/7}.f10{grid-area:3/7/4/13}
+.camps{display:grid;grid-template-columns:repeat(4,1fr);gap:0 28px}
+.camps div{border-top:1px solid var(--line);padding:13px 0 0}
+.camps h2{font:600 20px/1.2 "Bricolage Grotesque",system-ui,sans-serif;margin-bottom:5px}
+.camps p{color:var(--ink-2)}
+@media(max-width:1000px){
+ .board{padding:28px 18px}header{grid-template-columns:1fr;gap:26px}h1{font-size:clamp(42px,12vw,76px)}
+ .stats{grid-template-columns:1fr 1fr;justify-content:start;gap:18px 32px}
+ .frames{grid-template-columns:1fr;grid-template-rows:none}.frames>*{grid-area:auto}
+ figure{aspect-ratio:4/3}.f1{aspect-ratio:4/5}.camps{grid-template-columns:1fr;gap:16px}
+}
+</style>
+</head>
+<body>
+<main class="board">
+<header>
+ <div><h1>Birbhum, <em>frame by frame.</em></h1>
+ <p class="by">Jatin Verma · Digital Communication, I-PAC · West Bengal, 2026</p></div>
+ <div class="stats">
+  <div><strong>10M+</strong><span>flagship campaign views</span></div>
+  <div><strong>1M+</strong><span>followers</span></div>
+  <div><strong>20+</strong><span>pages built and scaled</span></div>
+  <div><strong>2,500+</strong><span>digital volunteers</span></div>
+ </div>
+</header>
+<section class="frames" aria-label="Campaign storyboard">
+ <figure class="f1"><img src="assets/img/campaigns/01-digital-joddha.jpg" alt="Jatin Verma on a long blue stage before an event"><figcaption><b>Digital Joddha</b>On stage in Kolkata before the event</figcaption></figure>
+ <figure class="f2"><img src="assets/img/campaigns/02-panchali.jpg" alt="Two women at an outdoor event"><figcaption><b>Unnayaner Panchali</b>Women at the Rampurhat event</figcaption></figure>
+ <figure class="f3"><img src="assets/img/campaigns/03-tapashilir-conclave.jpg" alt="A full auditorium under rows of ceiling lights"><figcaption><b>Tapashilir Sanglap</b>The launch conclave, Kolkata</figcaption></figure>
+ <figure class="f4"><img src="assets/img/campaigns/04-farmers.jpg" alt="Women seated on a blue sheet under trees at a farmers meeting"><figcaption><b>Farmer outreach</b>Farmers and farm workers, Suri II, March 2026</figcaption></figure>
+ <figure class="f5"><img src="assets/img/campaigns/05-tapashilir-village.jpg" alt="Women seated on woven mats facing speakers at a village meeting"><figcaption><b>Sanglap in the village</b>Bolpur Sriniketan block, on mats under the trees</figcaption></figure>
+ <figure class="f6"><img src="assets/img/campaigns/06-campaign-van.jpg" alt="Villagers standing beside a blue and yellow campaign van"><figcaption><b>The campaign van</b>Tapashilir Sanglap reaches Hatora, Sainthia</figcaption></figure>
+ <figure class="f7"><img src="assets/img/campaigns/07-mahila.jpg" alt="Women in bright saris seated together in a village lane"><figcaption><b>Mahila outreach</b>Women at a Sanglap meeting in Nanur</figcaption></figure>
+ <figure class="f8"><img src="assets/img/campaigns/08-youth.jpg" alt="Two young women holding forms beside an older woman"><figcaption><b>Youth outreach</b>Young applicants with their forms</figcaption></figure>
+ <figure class="f9"><img src="assets/img/campaigns/09-crowd.jpg" alt="Women in a crowd smiling with raised hands"><figcaption><b>The response</b>Hands up across the ground</figcaption></figure>
+ <figure class="f10"><img src="assets/img/campaigns/11-core-team.jpg" alt="Jatin's I-PAC team together on the stage"><figcaption><b>My team</b>On stage in Kolkata</figcaption></figure>
+</section>
+ <div class="camps">
+  <div><h2>Abar Jitbe Bangla</h2><p>Led Birbhum outreach as a core team member.</p></div>
+  <div><h2>Ami Banglar Digital Joddha</h2><p>Led Birbhum outreach, including the January 2026 conclave launch.</p></div>
+  <div><h2>Unnayaner Panchali</h2><p>Ran on-ground activation: 4 e-rickshaws per gram panchayat and women-led neighbourhood sessions.</p></div>
+  <div><h2>Tapashilir Sanglap</h2><p>One of four flagship campaigns that together passed 10M views.</p></div>
+ </div>
+</main>
+</body>
+</html>
